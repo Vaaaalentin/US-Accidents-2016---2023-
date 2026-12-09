@@ -1,6 +1,6 @@
 # US Accidents Analysis (2016–2023) — Programming for Data Science
 
-Final project for the **Programming for Data Science** course at **ESILV (Pôle Léonard de Vinci)**.  
+Final project for the **Programming for Data Science**.  
 This project applies the Knowledge Discovery in Databases (KDD) process to analyze 7.7 million traffic accidents across the United States and present the results in an interactive Python Dash dashboard.
 
 ## Team Members
